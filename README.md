@@ -18,3 +18,4 @@ Each weekly folder includes:
 - Client Project Python script (`client_project_*.py`)
 - 2-page Weekly Internship Performance Report (`Week_*_Report.pdf`)
 - Concept summary (`summary_week*.md`)
+
